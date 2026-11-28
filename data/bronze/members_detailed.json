@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-11-27T14:30:08.849000",
+      "extracted_at": "2026-11-28T13:45:47.162124",
       "file_path": "data/bronze/members_detailed.json",
       "record_count": 24
     }
@@ -524,7 +524,7 @@
     "hireable": true,
     "bio": "Salesforce Development Professional/Linux Aficionado/Economics Dilettante. \r\n\r\nPrincipal, @octoberswimmer.",
     "twitter_username": null,
-    "public_repos": 328,
+    "public_repos": 329,
     "public_gists": 68,
     "followers": 137,
     "following": 135,
@@ -669,7 +669,7 @@
     "followers": 120,
     "following": 85,
     "created_at": "2009-03-20T21:32:21Z",
-    "updated_at": "2026-11-25T18:05:49Z"
+    "updated_at": "2026-11-27T22:14:31Z"
   },
   {
     "login": "pirosm1",
