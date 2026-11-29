@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-11-28T13:45:47.162124",
+      "extracted_at": "2026-11-29T13:52:47.513968",
       "file_path": "data/bronze/members_detailed.json",
       "record_count": 24
     }
@@ -174,7 +174,7 @@
     "hireable": true,
     "bio": "Passionate developer. I love clean code, clean logic and my girlfriend.",
     "twitter_username": null,
-    "public_repos": 160,
+    "public_repos": 161,
     "public_gists": 39,
     "followers": 245,
     "following": 29,
@@ -524,7 +524,7 @@
     "hireable": true,
     "bio": "Salesforce Development Professional/Linux Aficionado/Economics Dilettante. \r\n\r\nPrincipal, @octoberswimmer.",
     "twitter_username": null,
-    "public_repos": 329,
+    "public_repos": 330,
     "public_gists": 68,
     "followers": 137,
     "following": 135,
