@@ -31,9 +31,9 @@
   "followers": 7,
   "following": 2,
   "created_at": "2013-06-25T14:19:56Z",
-  "updated_at": "2026-11-18T15:32:58Z",
+  "updated_at": "2026-12-03T02:06:01Z",
   "_metadata": {
-    "extracted_at": "2026-12-01T23:19:02.876862",
+    "extracted_at": "2026-12-03T04:27:16.255497",
     "file_path": "data/bronze/member_jwsloan.json"
   }
 }
