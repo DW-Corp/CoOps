@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-03T04:27:48.957537",
+      "extracted_at": "2026-12-04T05:39:52.047178",
       "file_path": "data/silver/members_analytics.json",
       "record_count": 24
     }
@@ -19,9 +19,9 @@
     "following": 142,
     "created_at": "2009-11-16T10:44:47Z",
     "updated_at": "2026-11-17T13:58:19Z",
-    "maturity_score": 125.1735272107941,
+    "maturity_score": 125.17360751272955,
     "status": "established",
-    "account_age_days": 6225
+    "account_age_days": 6226
   },
   {
     "login": "dalpo",
@@ -36,9 +36,9 @@
     "following": 560,
     "created_at": "2009-02-21T15:21:29Z",
     "updated_at": "2026-05-06T09:34:05Z",
-    "maturity_score": 113.98147894344913,
+    "maturity_score": 113.98155593167009,
     "status": "established",
-    "account_age_days": 6493
+    "account_age_days": 6494
   },
   {
     "login": "danrleypereira",
@@ -53,9 +53,9 @@
     "following": 43,
     "created_at": "2015-04-20T00:48:52Z",
     "updated_at": "2026-11-11T11:53:23Z",
-    "maturity_score": 96.91651246755175,
+    "maturity_score": 96.91663021157679,
     "status": "established",
-    "account_age_days": 4245
+    "account_age_days": 4246
   },
   {
     "login": "polyanacunha",
@@ -70,9 +70,9 @@
     "following": 2,
     "created_at": "2022-02-01T23:41:40Z",
     "updated_at": "2026-11-23T16:10:26Z",
-    "maturity_score": 63.738330799797396,
+    "maturity_score": 63.7386138453753,
     "status": "established",
-    "account_age_days": 1765
+    "account_age_days": 1766
   },
   {
     "login": "madeindjs",
@@ -83,13 +83,13 @@
     "email": "alexandre@rsseau.fr",
     "bio": "Passionate developer. I love clean code, clean logic and my girlfriend.",
     "public_repos": 161,
-    "followers": 245,
+    "followers": 246,
     "following": 29,
     "created_at": "2015-04-06T08:45:43Z",
     "updated_at": "2026-11-11T08:49:29Z",
-    "maturity_score": 129.547814559306,
+    "maturity_score": 129.62906795788842,
     "status": "established",
-    "account_age_days": 4258
+    "account_age_days": 4259
   },
   {
     "login": "hoffmanc",
@@ -104,9 +104,9 @@
     "following": 24,
     "created_at": "2010-01-28T14:52:51Z",
     "updated_at": "2026-11-26T15:50:40Z",
-    "maturity_score": 69.09334511603561,
+    "maturity_score": 69.09342637060635,
     "status": "established",
-    "account_age_days": 6152
+    "account_age_days": 6153
   },
   {
     "login": "epatarroyo",
@@ -121,9 +121,9 @@
     "following": 2,
     "created_at": "2012-12-07T13:13:24Z",
     "updated_at": "2026-11-19T09:00:27Z",
-    "maturity_score": 32.47994988306711,
+    "maturity_score": 32.48004774000057,
     "status": "new",
-    "account_age_days": 5108
+    "account_age_days": 5109
   },
   {
     "login": "etagwerker",
@@ -138,9 +138,9 @@
     "following": 13,
     "created_at": "2008-07-20T09:41:15Z",
     "updated_at": "2026-11-22T00:17:21Z",
-    "maturity_score": 130.8622863534845,
+    "maturity_score": 130.86236086358076,
     "status": "established",
-    "account_age_days": 6709
+    "account_age_days": 6710
   },
   {
     "login": "xpepper",
@@ -155,9 +155,9 @@
     "following": 22,
     "created_at": "2010-10-23T13:59:12Z",
     "updated_at": "2026-12-01T21:29:04Z",
-    "maturity_score": 115.45319280277059,
+    "maturity_score": 115.45327775732011,
     "status": "established",
-    "account_age_days": 5884
+    "account_age_days": 5885
   },
   {
     "login": "rulrok",
@@ -172,9 +172,9 @@
     "following": 30,
     "created_at": "2012-12-21T12:17:11Z",
     "updated_at": "2026-10-12T14:24:17Z",
-    "maturity_score": 85.68408289162531,
+    "maturity_score": 85.6841810174229,
     "status": "established",
-    "account_age_days": 5094
+    "account_age_days": 5095
   },
   {
     "login": "Drahkir",
@@ -189,9 +189,9 @@
     "following": 3,
     "created_at": "2010-04-16T17:06:42Z",
     "updated_at": "2022-04-11T02:37:39Z",
-    "maturity_score": 57.8623904433493,
+    "maturity_score": 57.862472741102756,
     "status": "established",
-    "account_age_days": 6074
+    "account_age_days": 6075
   },
   {
     "login": "larkinscott",
@@ -202,13 +202,13 @@
     "email": "scott@codeclimate.com",
     "bio": null,
     "public_repos": 13,
-    "followers": 23,
+    "followers": 24,
     "following": 18,
     "created_at": "2016-10-12T17:09:10Z",
     "updated_at": "2025-11-14T21:34:21Z",
-    "maturity_score": 75.58683289368773,
+    "maturity_score": 76.40340775507488,
     "status": "established",
-    "account_age_days": 3703
+    "account_age_days": 3704
   },
   {
     "login": "vrybas",
@@ -223,9 +223,9 @@
     "following": 18,
     "created_at": "2008-10-23T06:42:07Z",
     "updated_at": "2026-11-17T09:36:37Z",
-    "maturity_score": 99.86710327313492,
+    "maturity_score": 99.86717885321215,
     "status": "established",
-    "account_age_days": 6614
+    "account_age_days": 6615
   },
   {
     "login": "gunn",
@@ -240,9 +240,9 @@
     "following": 12,
     "created_at": "2008-12-24T14:56:57Z",
     "updated_at": "2026-07-31T12:26:02Z",
-    "maturity_score": 99.10946827940623,
+    "maturity_score": 99.10954457451587,
     "status": "established",
-    "account_age_days": 6552
+    "account_age_days": 6553
   },
   {
     "login": "cwarden",
@@ -256,10 +256,10 @@
     "followers": 139,
     "following": 135,
     "created_at": "2010-09-03T22:16:37Z",
-    "updated_at": "2026-11-08T01:27:52Z",
-    "maturity_score": 120.60158707564929,
+    "updated_at": "2026-12-03T13:22:22Z",
+    "maturity_score": 120.60167131455103,
     "status": "established",
-    "account_age_days": 5934
+    "account_age_days": 5935
   },
   {
     "login": "Darksider3",
@@ -274,9 +274,9 @@
     "following": 3,
     "created_at": "2011-04-24T19:28:47Z",
     "updated_at": "2026-11-30T09:24:42Z",
-    "maturity_score": 60.37260152514284,
+    "maturity_score": 60.3726892059848,
     "status": "established",
-    "account_age_days": 5701
+    "account_age_days": 5702
   },
   {
     "login": "dougjohnston",
@@ -288,12 +288,12 @@
     "bio": null,
     "public_repos": 37,
     "followers": 31,
-    "following": 8,
+    "following": 9,
     "created_at": "2008-06-02T05:34:00Z",
     "updated_at": "2026-07-28T16:45:14Z",
-    "maturity_score": 84.6367176688108,
+    "maturity_score": 84.6368656196922,
     "status": "established",
-    "account_age_days": 6757
+    "account_age_days": 6759
   },
   {
     "login": "jwsloan",
@@ -308,9 +308,9 @@
     "following": 2,
     "created_at": "2013-06-25T14:19:56Z",
     "updated_at": "2026-12-03T02:06:01Z",
-    "maturity_score": 58.019572632265,
+    "maturity_score": 58.019674475630254,
     "status": "established",
-    "account_age_days": 4908
+    "account_age_days": 4909
   },
   {
     "login": "matjack1",
@@ -325,9 +325,9 @@
     "following": 85,
     "created_at": "2009-03-20T21:32:21Z",
     "updated_at": "2026-11-27T22:14:31Z",
-    "maturity_score": 113.09108434378207,
+    "maturity_score": 113.09116165340727,
     "status": "established",
-    "account_age_days": 6466
+    "account_age_days": 6467
   },
   {
     "login": "pirosm1",
@@ -342,9 +342,9 @@
     "following": 1,
     "created_at": "2015-09-04T18:03:23Z",
     "updated_at": "2026-09-13T09:02:53Z",
-    "maturity_score": 32.724265290895076,
+    "maturity_score": 32.72438698981255,
     "status": "new",
-    "account_age_days": 4107
+    "account_age_days": 4108
   },
   {
     "login": "piamancini",
@@ -359,9 +359,9 @@
     "following": 0,
     "created_at": "2013-02-22T15:56:23Z",
     "updated_at": "2026-10-28T16:25:54Z",
-    "maturity_score": 134.2015579387563,
+    "maturity_score": 134.20165729295434,
     "status": "established",
-    "account_age_days": 5031
+    "account_age_days": 5032
   },
   {
     "login": "yoX64",
@@ -375,10 +375,10 @@
     "followers": 17,
     "following": 19,
     "created_at": "2013-02-10T15:08:57Z",
-    "updated_at": "2026-11-30T13:42:59Z",
-    "maturity_score": 66.22929558982537,
+    "updated_at": "2026-12-03T14:42:07Z",
+    "maturity_score": 66.22939470767682,
     "status": "established",
-    "account_age_days": 5043
+    "account_age_days": 5044
   },
   {
     "login": "dependabot[bot]",
@@ -393,9 +393,9 @@
     "following": 0,
     "created_at": "2019-04-16T22:34:25Z",
     "updated_at": "2019-05-23T08:22:16Z",
-    "maturity_score": 3.9665398859402075,
+    "maturity_score": 3.9667191938137445,
     "status": "new",
-    "account_age_days": 2787
+    "account_age_days": 2788
   },
   {
     "login": "morrme",
@@ -410,8 +410,8 @@
     "following": 0,
     "created_at": "2017-03-19T03:33:44Z",
     "updated_at": "2021-05-25T02:08:44Z",
-    "maturity_score": 67.08124968693033,
+    "maturity_score": 67.08139063125826,
     "status": "established",
-    "account_age_days": 3546
+    "account_age_days": 3547
   }
 ]
