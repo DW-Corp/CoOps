@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-09T18:34:21.411390",
+      "extracted_at": "2026-12-10T20:25:37.228435",
       "file_path": "data/bronze/members_detailed.json",
       "record_count": 24
     }
@@ -36,7 +36,7 @@
     "twitter_username": null,
     "public_repos": 197,
     "public_gists": 45,
-    "followers": 189,
+    "followers": 190,
     "following": 142,
     "created_at": "2009-11-16T10:44:47Z",
     "updated_at": "2026-11-17T13:58:19Z"
@@ -526,7 +526,7 @@
     "twitter_username": null,
     "public_repos": 333,
     "public_gists": 68,
-    "followers": 139,
+    "followers": 138,
     "following": 135,
     "created_at": "2010-09-03T22:16:37Z",
     "updated_at": "2026-12-03T13:22:22Z"
@@ -669,7 +669,7 @@
     "followers": 120,
     "following": 85,
     "created_at": "2009-03-20T21:32:21Z",
-    "updated_at": "2026-12-09T09:39:27Z"
+    "updated_at": "2026-12-10T09:02:23Z"
   },
   {
     "login": "pirosm1",
