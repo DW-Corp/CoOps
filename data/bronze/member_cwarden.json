@@ -28,12 +28,12 @@
   "twitter_username": null,
   "public_repos": 333,
   "public_gists": 68,
-  "followers": 138,
+  "followers": 136,
   "following": 136,
   "created_at": "2010-09-03T22:16:37Z",
   "updated_at": "2026-12-03T13:22:22Z",
   "_metadata": {
-    "extracted_at": "2026-12-12T20:16:33.914655",
+    "extracted_at": "2026-12-13T19:37:22.233011",
     "file_path": "data/bronze/member_cwarden.json"
   }
 }

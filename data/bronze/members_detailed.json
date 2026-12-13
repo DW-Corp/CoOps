@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-12T20:16:33.911392",
+      "extracted_at": "2026-12-13T19:37:22.231135",
       "file_path": "data/bronze/members_detailed.json",
       "record_count": 24
     }
@@ -71,7 +71,7 @@
     "twitter_username": null,
     "public_repos": 133,
     "public_gists": 24,
-    "followers": 113,
+    "followers": 112,
     "following": 560,
     "created_at": "2009-02-21T15:21:29Z",
     "updated_at": "2026-05-06T09:34:05Z"
@@ -526,7 +526,7 @@
     "twitter_username": null,
     "public_repos": 333,
     "public_gists": 68,
-    "followers": 138,
+    "followers": 136,
     "following": 136,
     "created_at": "2010-09-03T22:16:37Z",
     "updated_at": "2026-12-03T13:22:22Z"
