@@ -1,58 +1,58 @@
 {
-  "created_at": "2026-12-13T19:37:26.554653",
+  "created_at": "2026-12-13T19:37:46.687767",
   "layers": {
     "bronze": {
       "repositories": [
-        "data/bronze/repo_MIT.json",
-        "data/bronze/repo_tomatoes.json",
-        "data/bronze/repositories_raw.json",
         "data/bronze/repositories_filtered.json",
-        "data/bronze/repo_Clash.json",
-        "data/bronze/repo_reurb-ibict.json",
+        "data/bronze/repo_tomatoes.json",
         "data/bronze/repositories_detailed.json",
-        "data/bronze/repo_pro-bono.json"
+        "data/bronze/repo_Clash.json",
+        "data/bronze/repo_MIT.json",
+        "data/bronze/repo_pro-bono.json",
+        "data/bronze/repositories_raw.json",
+        "data/bronze/repo_reurb-ibict.json"
       ],
       "members": [
-        "data/bronze/member_morrme.json",
-        "data/bronze/member_hoffmanc.json",
+        "data/bronze/member_vrybas.json",
+        "data/bronze/member_etagwerker.json",
+        "data/bronze/member_yoX64.json",
         "data/bronze/member_cwarden.json",
-        "data/bronze/member_dougjohnston.json",
-        "data/bronze/member_polyanacunha.json",
         "data/bronze/member_matjack1.json",
+        "data/bronze/member_dalpo.json",
+        "data/bronze/member_jwsloan.json",
+        "data/bronze/member_piamancini.json",
+        "data/bronze/member_rulrok.json",
+        "data/bronze/members_basic.json",
+        "data/bronze/member_dependabot[bot].json",
+        "data/bronze/member_morrme.json",
+        "data/bronze/member_dougjohnston.json",
+        "data/bronze/member_xpepper.json",
         "data/bronze/member_pirosm1.json",
-        "data/bronze/member_larkinscott.json",
+        "data/bronze/member_polyanacunha.json",
+        "data/bronze/member_potomak.json",
         "data/bronze/member_epatarroyo.json",
-        "data/bronze/member_danrleypereira.json",
         "data/bronze/member_Darksider3.json",
         "data/bronze/member_gunn.json",
-        "data/bronze/member_piamancini.json",
+        "data/bronze/members_detailed.json",
+        "data/bronze/member_danrleypereira.json",
         "data/bronze/member_madeindjs.json",
-        "data/bronze/member_jwsloan.json",
-        "data/bronze/member_dalpo.json",
-        "data/bronze/member_dependabot[bot].json",
-        "data/bronze/member_yoX64.json",
-        "data/bronze/member_vrybas.json",
-        "data/bronze/members_basic.json",
-        "data/bronze/member_potomak.json",
-        "data/bronze/member_etagwerker.json",
-        "data/bronze/member_rulrok.json",
-        "data/bronze/member_xpepper.json",
-        "data/bronze/member_Drahkir.json",
-        "data/bronze/members_detailed.json"
+        "data/bronze/member_larkinscott.json",
+        "data/bronze/member_hoffmanc.json",
+        "data/bronze/member_Drahkir.json"
       ],
       "issues": [],
       "prs": [
         "data/bronze/prs_all.json",
         "data/bronze/commits_pro-bono.json",
-        "data/bronze/prs_pro-bono.json",
-        "data/bronze/issue_events_pro-bono.json"
+        "data/bronze/issue_events_pro-bono.json",
+        "data/bronze/prs_pro-bono.json"
       ],
       "commits": [
-        "data/bronze/commits_Clash.json",
-        "data/bronze/commits_reurb-ibict.json",
         "data/bronze/commits_MIT.json",
         "data/bronze/commits_all.json",
-        "data/bronze/commits_tomatoes.json"
+        "data/bronze/commits_tomatoes.json",
+        "data/bronze/commits_Clash.json",
+        "data/bronze/commits_reurb-ibict.json"
       ],
       "events": [
         "data/bronze/issue_events_all.json"
@@ -63,26 +63,26 @@
     },
     "silver": {
       "member_analytics": [
-        "data/silver/maturity_bands.json",
         "data/silver/members_analytics.json",
+        "data/silver/maturity_bands.json",
         "data/silver/member_status_distribution.json"
       ],
       "contribution_metrics": [
         "data/silver/contribution_distribution.json",
-        "data/silver/repository_metrics.json",
-        "data/silver/contribution_metrics.json"
+        "data/silver/contribution_metrics.json",
+        "data/silver/repository_metrics.json"
       ],
       "collaboration_networks": [
-        "data/silver/repository_collaboration_analysis.json",
         "data/silver/collaboration_edges.json",
         "data/silver/user_collaboration_metrics.json",
+        "data/silver/repository_collaboration_analysis.json",
         "data/silver/network_statistics.json"
       ],
       "temporal_analysis": [
-        "data/silver/temporal_events.json",
         "data/silver/daily_activity_summary.json",
-        "data/silver/activity_heatmap.json",
-        "data/silver/temporal_statistics.json"
+        "data/silver/temporal_events.json",
+        "data/silver/temporal_statistics.json",
+        "data/silver/activity_heatmap.json"
       ],
       "summary_statistics": []
     },
@@ -172,370 +172,370 @@
   },
   "file_inventory": [
     {
-      "file_path": "data/bronze/member_morrme.json",
-      "layer": "bronze",
-      "size_bytes": 1417,
-      "modified_at": "2026-12-13T19:37:22.233681"
-    },
-    {
-      "file_path": "data/bronze/member_hoffmanc.json",
-      "layer": "bronze",
-      "size_bytes": 1510,
-      "modified_at": "2026-12-13T19:37:22.232346"
-    },
-    {
-      "file_path": "data/bronze/repo_MIT.json",
-      "layer": "bronze",
-      "size_bytes": 6707,
-      "modified_at": "2026-12-13T19:37:15.946749"
-    },
-    {
-      "file_path": "data/bronze/member_cwarden.json",
-      "layer": "bronze",
-      "size_bytes": 1620,
-      "modified_at": "2026-12-13T19:37:22.233063"
-    },
-    {
-      "file_path": "data/bronze/commits_Clash.json",
-      "layer": "bronze",
-      "size_bytes": 46111,
-      "modified_at": "2026-12-13T19:37:26.015343"
-    },
-    {
-      "file_path": "data/bronze/commits_reurb-ibict.json",
-      "layer": "bronze",
-      "size_bytes": 8069,
-      "modified_at": "2026-12-13T19:37:25.170979"
-    },
-    {
-      "file_path": "data/bronze/member_dougjohnston.json",
-      "layer": "bronze",
-      "size_bytes": 1569,
-      "modified_at": "2026-12-13T19:37:22.233194"
-    },
-    {
-      "file_path": "data/bronze/repo_tomatoes.json",
-      "layer": "bronze",
-      "size_bytes": 6857,
-      "modified_at": "2026-12-13T19:37:16.879655"
-    },
-    {
-      "file_path": "data/bronze/member_polyanacunha.json",
-      "layer": "bronze",
-      "size_bytes": 1594,
-      "modified_at": "2026-12-13T19:37:22.232196"
-    },
-    {
-      "file_path": "data/bronze/prs_all.json",
-      "layer": "bronze",
-      "size_bytes": 5567,
-      "modified_at": "2026-12-13T19:37:24.917248"
-    },
-    {
-      "file_path": "data/bronze/member_matjack1.json",
-      "layer": "bronze",
-      "size_bytes": 1626,
-      "modified_at": "2026-12-13T19:37:22.233332"
-    },
-    {
-      "file_path": "data/bronze/member_pirosm1.json",
-      "layer": "bronze",
-      "size_bytes": 1500,
-      "modified_at": "2026-12-13T19:37:22.233397"
-    },
-    {
-      "file_path": "data/bronze/member_larkinscott.json",
-      "layer": "bronze",
-      "size_bytes": 1533,
-      "modified_at": "2026-12-13T19:37:22.232864"
-    },
-    {
-      "file_path": "data/bronze/member_epatarroyo.json",
-      "layer": "bronze",
-      "size_bytes": 1522,
-      "modified_at": "2026-12-13T19:37:22.232515"
-    },
-    {
-      "file_path": "data/bronze/commits_MIT.json",
-      "layer": "bronze",
-      "size_bytes": 17229,
-      "modified_at": "2026-12-13T19:37:25.482289"
-    },
-    {
-      "file_path": "data/bronze/registry.json",
-      "layer": "bronze",
-      "size_bytes": 1969,
-      "modified_at": "2026-12-13T19:37:26.454232"
-    },
-    {
-      "file_path": "data/bronze/member_danrleypereira.json",
-      "layer": "bronze",
-      "size_bytes": 1671,
-      "modified_at": "2026-12-13T19:37:22.232123"
-    },
-    {
-      "file_path": "data/bronze/member_Darksider3.json",
-      "layer": "bronze",
-      "size_bytes": 1521,
-      "modified_at": "2026-12-13T19:37:22.233128"
-    },
-    {
-      "file_path": "data/bronze/commits_pro-bono.json",
-      "layer": "bronze",
-      "size_bytes": 2802,
-      "modified_at": "2026-12-13T19:37:25.699983"
-    },
-    {
-      "file_path": "data/bronze/issue_events_all.json",
-      "layer": "bronze",
-      "size_bytes": 9664,
-      "modified_at": "2026-12-13T19:37:24.917518"
-    },
-    {
-      "file_path": "data/bronze/member_gunn.json",
-      "layer": "bronze",
-      "size_bytes": 1408,
-      "modified_at": "2026-12-13T19:37:22.232996"
-    },
-    {
-      "file_path": "data/bronze/member_piamancini.json",
-      "layer": "bronze",
-      "size_bytes": 1512,
-      "modified_at": "2026-12-13T19:37:22.233483"
-    },
-    {
-      "file_path": "data/bronze/member_madeindjs.json",
-      "layer": "bronze",
-      "size_bytes": 1589,
-      "modified_at": "2026-12-13T19:37:22.232273"
-    },
-    {
-      "file_path": "data/bronze/commits_all.json",
-      "layer": "bronze",
-      "size_bytes": 477591,
-      "modified_at": "2026-12-13T19:37:26.452930"
-    },
-    {
-      "file_path": "data/bronze/prs_pro-bono.json",
-      "layer": "bronze",
-      "size_bytes": 5572,
-      "modified_at": "2026-12-13T19:37:23.585356"
-    },
-    {
-      "file_path": "data/bronze/member_jwsloan.json",
-      "layer": "bronze",
-      "size_bytes": 1435,
-      "modified_at": "2026-12-13T19:37:22.233259"
-    },
-    {
-      "file_path": "data/bronze/issue_events_pro-bono.json",
-      "layer": "bronze",
-      "size_bytes": 9669,
-      "modified_at": "2026-12-13T19:37:23.973676"
-    },
-    {
-      "file_path": "data/bronze/member_dalpo.json",
-      "layer": "bronze",
-      "size_bytes": 1478,
-      "modified_at": "2026-12-13T19:37:22.232046"
-    },
-    {
-      "file_path": "data/bronze/repositories_raw.json",
-      "layer": "bronze",
-      "size_bytes": 58909,
-      "modified_at": "2026-12-13T19:37:15.306587"
-    },
-    {
-      "file_path": "data/bronze/repositories_filtered.json",
-      "layer": "bronze",
-      "size_bytes": 41375,
-      "modified_at": "2026-12-13T19:37:15.306674"
-    },
-    {
-      "file_path": "data/bronze/repo_Clash.json",
-      "layer": "bronze",
-      "size_bytes": 6565,
-      "modified_at": "2026-12-13T19:37:16.598090"
-    },
-    {
-      "file_path": "data/bronze/repo_reurb-ibict.json",
-      "layer": "bronze",
-      "size_bytes": 6841,
-      "modified_at": "2026-12-13T19:37:15.635613"
-    },
-    {
-      "file_path": "data/bronze/member_dependabot[bot].json",
-      "layer": "bronze",
-      "size_bytes": 1569,
-      "modified_at": "2026-12-13T19:37:22.233614"
-    },
-    {
-      "file_path": "data/bronze/member_yoX64.json",
-      "layer": "bronze",
-      "size_bytes": 1489,
-      "modified_at": "2026-12-13T19:37:22.233549"
-    },
-    {
       "file_path": "data/bronze/member_vrybas.json",
       "layer": "bronze",
       "size_bytes": 1478,
-      "modified_at": "2026-12-13T19:37:22.232930"
-    },
-    {
-      "file_path": "data/bronze/members_basic.json",
-      "layer": "bronze",
-      "size_bytes": 6949,
-      "modified_at": "2026-12-13T19:37:18.227138"
-    },
-    {
-      "file_path": "data/bronze/repositories_detailed.json",
-      "layer": "bronze",
-      "size_bytes": 35294,
-      "modified_at": "2026-12-13T19:37:16.880817"
-    },
-    {
-      "file_path": "data/bronze/commits_tomatoes.json",
-      "layer": "bronze",
-      "size_bytes": 404053,
-      "modified_at": "2026-12-13T19:37:26.445930"
-    },
-    {
-      "file_path": "data/bronze/member_potomak.json",
-      "layer": "bronze",
-      "size_bytes": 1504,
-      "modified_at": "2026-12-13T19:37:22.231962"
+      "modified_at": "2026-12-13T19:37:35.863425"
     },
     {
       "file_path": "data/bronze/member_etagwerker.json",
       "layer": "bronze",
       "size_bytes": 1605,
-      "modified_at": "2026-12-13T19:37:22.232591"
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/member_yoX64.json",
+      "layer": "bronze",
+      "size_bytes": 1489,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/member_cwarden.json",
+      "layer": "bronze",
+      "size_bytes": 1620,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/member_matjack1.json",
+      "layer": "bronze",
+      "size_bytes": 1626,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/member_dalpo.json",
+      "layer": "bronze",
+      "size_bytes": 1478,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/member_jwsloan.json",
+      "layer": "bronze",
+      "size_bytes": 1435,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/repositories_filtered.json",
+      "layer": "bronze",
+      "size_bytes": 41375,
+      "modified_at": "2026-12-13T19:37:35.865426"
+    },
+    {
+      "file_path": "data/bronze/member_piamancini.json",
+      "layer": "bronze",
+      "size_bytes": 1512,
+      "modified_at": "2026-12-13T19:37:35.863425"
     },
     {
       "file_path": "data/bronze/member_rulrok.json",
       "layer": "bronze",
       "size_bytes": 1466,
-      "modified_at": "2026-12-13T19:37:22.232730"
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/members_basic.json",
+      "layer": "bronze",
+      "size_bytes": 6949,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/member_dependabot[bot].json",
+      "layer": "bronze",
+      "size_bytes": 1569,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/member_morrme.json",
+      "layer": "bronze",
+      "size_bytes": 1417,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/issue_events_all.json",
+      "layer": "bronze",
+      "size_bytes": 9664,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/repo_tomatoes.json",
+      "layer": "bronze",
+      "size_bytes": 6857,
+      "modified_at": "2026-12-13T19:37:35.864425"
+    },
+    {
+      "file_path": "data/bronze/prs_all.json",
+      "layer": "bronze",
+      "size_bytes": 5567,
+      "modified_at": "2026-12-13T19:37:35.864425"
+    },
+    {
+      "file_path": "data/bronze/commits_MIT.json",
+      "layer": "bronze",
+      "size_bytes": 17229,
+      "modified_at": "2026-12-13T19:37:35.859425"
+    },
+    {
+      "file_path": "data/bronze/member_dougjohnston.json",
+      "layer": "bronze",
+      "size_bytes": 1569,
+      "modified_at": "2026-12-13T19:37:35.862425"
     },
     {
       "file_path": "data/bronze/member_xpepper.json",
       "layer": "bronze",
       "size_bytes": 1607,
-      "modified_at": "2026-12-13T19:37:22.232662"
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/member_pirosm1.json",
+      "layer": "bronze",
+      "size_bytes": 1500,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/member_polyanacunha.json",
+      "layer": "bronze",
+      "size_bytes": 1594,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/repositories_detailed.json",
+      "layer": "bronze",
+      "size_bytes": 35294,
+      "modified_at": "2026-12-13T19:37:35.865426"
+    },
+    {
+      "file_path": "data/bronze/registry.json",
+      "layer": "bronze",
+      "size_bytes": 1969,
+      "modified_at": "2026-12-13T19:37:35.864425"
+    },
+    {
+      "file_path": "data/bronze/commits_all.json",
+      "layer": "bronze",
+      "size_bytes": 477591,
+      "modified_at": "2026-12-13T19:37:35.860425"
+    },
+    {
+      "file_path": "data/bronze/commits_tomatoes.json",
+      "layer": "bronze",
+      "size_bytes": 404053,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/member_potomak.json",
+      "layer": "bronze",
+      "size_bytes": 1504,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/commits_pro-bono.json",
+      "layer": "bronze",
+      "size_bytes": 2802,
+      "modified_at": "2026-12-13T19:37:35.860425"
+    },
+    {
+      "file_path": "data/bronze/member_epatarroyo.json",
+      "layer": "bronze",
+      "size_bytes": 1522,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/issue_events_pro-bono.json",
+      "layer": "bronze",
+      "size_bytes": 9669,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/member_Darksider3.json",
+      "layer": "bronze",
+      "size_bytes": 1521,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/repo_Clash.json",
+      "layer": "bronze",
+      "size_bytes": 6565,
+      "modified_at": "2026-12-13T19:37:35.864425"
+    },
+    {
+      "file_path": "data/bronze/repo_MIT.json",
+      "layer": "bronze",
+      "size_bytes": 6707,
+      "modified_at": "2026-12-13T19:37:35.864425"
+    },
+    {
+      "file_path": "data/bronze/commits_Clash.json",
+      "layer": "bronze",
+      "size_bytes": 46111,
+      "modified_at": "2026-12-13T19:37:35.859425"
+    },
+    {
+      "file_path": "data/bronze/member_gunn.json",
+      "layer": "bronze",
+      "size_bytes": 1408,
+      "modified_at": "2026-12-13T19:37:35.862425"
     },
     {
       "file_path": "data/bronze/repo_pro-bono.json",
       "layer": "bronze",
       "size_bytes": 6727,
-      "modified_at": "2026-12-13T19:37:16.252722"
-    },
-    {
-      "file_path": "data/bronze/member_Drahkir.json",
-      "layer": "bronze",
-      "size_bytes": 1458,
-      "modified_at": "2026-12-13T19:37:22.232796"
+      "modified_at": "2026-12-13T19:37:35.864425"
     },
     {
       "file_path": "data/bronze/members_detailed.json",
       "layer": "bronze",
       "size_bytes": 35591,
-      "modified_at": "2026-12-13T19:37:22.231336"
+      "modified_at": "2026-12-13T19:37:35.863425"
     },
     {
-      "file_path": "data/silver/repository_collaboration_analysis.json",
-      "layer": "silver",
+      "file_path": "data/bronze/member_danrleypereira.json",
+      "layer": "bronze",
+      "size_bytes": 1671,
+      "modified_at": "2026-12-13T19:37:35.862425"
+    },
+    {
+      "file_path": "data/bronze/member_madeindjs.json",
+      "layer": "bronze",
+      "size_bytes": 1589,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/member_larkinscott.json",
+      "layer": "bronze",
+      "size_bytes": 1533,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/commits_reurb-ibict.json",
+      "layer": "bronze",
+      "size_bytes": 8069,
+      "modified_at": "2026-12-13T19:37:35.860425"
+    },
+    {
+      "file_path": "data/bronze/member_hoffmanc.json",
+      "layer": "bronze",
+      "size_bytes": 1510,
+      "modified_at": "2026-12-13T19:37:35.863425"
+    },
+    {
+      "file_path": "data/bronze/repositories_raw.json",
+      "layer": "bronze",
+      "size_bytes": 58909,
+      "modified_at": "2026-12-13T19:37:35.865426"
+    },
+    {
+      "file_path": "data/bronze/member_Drahkir.json",
+      "layer": "bronze",
       "size_bytes": 1458,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "modified_at": "2026-12-13T19:37:35.862425"
     },
     {
-      "file_path": "data/silver/temporal_events.json",
-      "layer": "silver",
-      "size_bytes": 13691,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "file_path": "data/bronze/prs_pro-bono.json",
+      "layer": "bronze",
+      "size_bytes": 5572,
+      "modified_at": "2026-12-13T19:37:35.864425"
     },
     {
-      "file_path": "data/silver/cross_repository_hubs.json",
-      "layer": "silver",
-      "size_bytes": 361,
-      "modified_at": "2026-12-13T19:37:01.354934"
-    },
-    {
-      "file_path": "data/silver/contribution_distribution.json",
-      "layer": "silver",
-      "size_bytes": 336,
-      "modified_at": "2026-12-13T19:37:01.354934"
-    },
-    {
-      "file_path": "data/silver/maturity_bands.json",
-      "layer": "silver",
-      "size_bytes": 165,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "file_path": "data/bronze/repo_reurb-ibict.json",
+      "layer": "bronze",
+      "size_bytes": 6841,
+      "modified_at": "2026-12-13T19:37:35.864425"
     },
     {
       "file_path": "data/silver/collaboration_edges.json",
       "layer": "silver",
       "size_bytes": 10198,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "modified_at": "2026-12-13T19:37:46.508405"
     },
     {
-      "file_path": "data/silver/registry.json",
+      "file_path": "data/silver/contribution_distribution.json",
       "layer": "silver",
-      "size_bytes": 833,
-      "modified_at": "2026-12-13T19:37:01.354934"
-    },
-    {
-      "file_path": "data/silver/user_collaboration_metrics.json",
-      "layer": "silver",
-      "size_bytes": 4755,
-      "modified_at": "2026-12-13T19:37:01.354934"
-    },
-    {
-      "file_path": "data/silver/members_analytics.json",
-      "layer": "silver",
-      "size_bytes": 11233,
-      "modified_at": "2026-12-13T19:37:01.354934"
-    },
-    {
-      "file_path": "data/silver/member_status_distribution.json",
-      "layer": "silver",
-      "size_bytes": 170,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "size_bytes": 336,
+      "modified_at": "2026-12-13T19:37:46.507046"
     },
     {
       "file_path": "data/silver/daily_activity_summary.json",
       "layer": "silver",
       "size_bytes": 9693,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "modified_at": "2026-12-13T19:37:46.514084"
     },
     {
-      "file_path": "data/silver/activity_heatmap.json",
+      "file_path": "data/silver/temporal_events.json",
       "layer": "silver",
-      "size_bytes": 12029,
-      "modified_at": "2026-12-13T19:37:01.353571"
+      "size_bytes": 13691,
+      "modified_at": "2026-12-13T19:37:46.512405"
     },
     {
-      "file_path": "data/silver/repository_metrics.json",
+      "file_path": "data/silver/user_collaboration_metrics.json",
       "layer": "silver",
-      "size_bytes": 920,
-      "modified_at": "2026-12-13T19:37:01.354934"
-    },
-    {
-      "file_path": "data/silver/network_statistics.json",
-      "layer": "silver",
-      "size_bytes": 313,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "size_bytes": 4755,
+      "modified_at": "2026-12-13T19:37:46.509746"
     },
     {
       "file_path": "data/silver/temporal_statistics.json",
       "layer": "silver",
       "size_bytes": 425,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "modified_at": "2026-12-13T19:37:46.515129"
+    },
+    {
+      "file_path": "data/silver/members_analytics.json",
+      "layer": "silver",
+      "size_bytes": 11235,
+      "modified_at": "2026-12-13T19:37:46.498904"
+    },
+    {
+      "file_path": "data/silver/activity_heatmap.json",
+      "layer": "silver",
+      "size_bytes": 12029,
+      "modified_at": "2026-12-13T19:37:46.514763"
     },
     {
       "file_path": "data/silver/contribution_metrics.json",
       "layer": "silver",
       "size_bytes": 3345,
-      "modified_at": "2026-12-13T19:37:01.354934"
+      "modified_at": "2026-12-13T19:37:46.506701"
+    },
+    {
+      "file_path": "data/silver/registry.json",
+      "layer": "silver",
+      "size_bytes": 833,
+      "modified_at": "2026-12-13T19:37:46.515419"
+    },
+    {
+      "file_path": "data/silver/repository_collaboration_analysis.json",
+      "layer": "silver",
+      "size_bytes": 1458,
+      "modified_at": "2026-12-13T19:37:46.509943"
+    },
+    {
+      "file_path": "data/silver/maturity_bands.json",
+      "layer": "silver",
+      "size_bytes": 165,
+      "modified_at": "2026-12-13T19:37:46.503846"
+    },
+    {
+      "file_path": "data/silver/cross_repository_hubs.json",
+      "layer": "silver",
+      "size_bytes": 361,
+      "modified_at": "2026-12-13T19:37:46.510080"
+    },
+    {
+      "file_path": "data/silver/repository_metrics.json",
+      "layer": "silver",
+      "size_bytes": 920,
+      "modified_at": "2026-12-13T19:37:46.506894"
+    },
+    {
+      "file_path": "data/silver/network_statistics.json",
+      "layer": "silver",
+      "size_bytes": 313,
+      "modified_at": "2026-12-13T19:37:46.510199"
+    },
+    {
+      "file_path": "data/silver/member_status_distribution.json",
+      "layer": "silver",
+      "size_bytes": 170,
+      "modified_at": "2026-12-13T19:37:46.499145"
     }
   ]
 }
