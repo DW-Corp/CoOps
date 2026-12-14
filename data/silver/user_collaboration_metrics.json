@@ -1,46 +1,46 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-13T19:37:46.509561",
+      "extracted_at": "2026-12-14T21:50:50.649536",
       "file_path": "data/silver/user_collaboration_metrics.json",
       "record_count": 13
     }
   },
   {
-    "user": "matjack1",
+    "user": "dependabot[bot]",
     "collaborator_count": 12,
     "collaborators": [
-      "etagwerker",
-      "jwsloan",
+      "hoffmanc",
       "potomak",
       "madeindjs",
-      "Drahkir",
+      "etagwerker",
       "danrleypereira",
-      "hoffmanc",
-      "dependabot[bot]",
+      "Drahkir",
+      "jwsloan",
       "morrme",
-      "pirosm1",
       "rulrok",
-      "epatarroyo"
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
     ],
     "repositories_contributed": 1
   },
   {
-    "user": "jwsloan",
+    "user": "hoffmanc",
     "collaborator_count": 12,
     "collaborators": [
-      "etagwerker",
-      "matjack1",
+      "dependabot[bot]",
       "potomak",
       "madeindjs",
-      "Drahkir",
+      "etagwerker",
       "danrleypereira",
-      "hoffmanc",
-      "dependabot[bot]",
+      "Drahkir",
+      "jwsloan",
       "morrme",
-      "pirosm1",
       "rulrok",
-      "epatarroyo"
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
     ],
     "repositories_contributed": 1
   },
@@ -48,18 +48,18 @@
     "user": "potomak",
     "collaborator_count": 12,
     "collaborators": [
-      "etagwerker",
-      "matjack1",
-      "jwsloan",
-      "madeindjs",
-      "Drahkir",
-      "danrleypereira",
-      "hoffmanc",
       "dependabot[bot]",
+      "hoffmanc",
+      "madeindjs",
+      "etagwerker",
+      "danrleypereira",
+      "Drahkir",
+      "jwsloan",
       "morrme",
-      "pirosm1",
       "rulrok",
-      "epatarroyo"
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
     ],
     "repositories_contributed": 1
   },
@@ -67,151 +67,18 @@
     "user": "madeindjs",
     "collaborator_count": 12,
     "collaborators": [
-      "etagwerker",
-      "matjack1",
-      "jwsloan",
-      "potomak",
-      "Drahkir",
-      "danrleypereira",
-      "hoffmanc",
       "dependabot[bot]",
-      "morrme",
-      "pirosm1",
-      "rulrok",
-      "epatarroyo"
-    ],
-    "repositories_contributed": 1
-  },
-  {
-    "user": "Drahkir",
-    "collaborator_count": 12,
-    "collaborators": [
-      "etagwerker",
-      "matjack1",
-      "jwsloan",
-      "potomak",
-      "madeindjs",
-      "danrleypereira",
       "hoffmanc",
-      "dependabot[bot]",
-      "morrme",
-      "pirosm1",
-      "rulrok",
-      "epatarroyo"
-    ],
-    "repositories_contributed": 1
-  },
-  {
-    "user": "danrleypereira",
-    "collaborator_count": 12,
-    "collaborators": [
-      "etagwerker",
-      "matjack1",
-      "jwsloan",
       "potomak",
-      "madeindjs",
-      "Drahkir",
-      "hoffmanc",
-      "dependabot[bot]",
-      "morrme",
-      "pirosm1",
-      "rulrok",
-      "epatarroyo"
-    ],
-    "repositories_contributed": 4
-  },
-  {
-    "user": "hoffmanc",
-    "collaborator_count": 12,
-    "collaborators": [
       "etagwerker",
-      "matjack1",
-      "jwsloan",
-      "potomak",
-      "madeindjs",
-      "Drahkir",
       "danrleypereira",
-      "dependabot[bot]",
-      "morrme",
-      "pirosm1",
-      "rulrok",
-      "epatarroyo"
-    ],
-    "repositories_contributed": 1
-  },
-  {
-    "user": "dependabot[bot]",
-    "collaborator_count": 12,
-    "collaborators": [
-      "etagwerker",
-      "matjack1",
-      "jwsloan",
-      "potomak",
-      "madeindjs",
       "Drahkir",
-      "danrleypereira",
-      "hoffmanc",
-      "morrme",
-      "pirosm1",
-      "rulrok",
-      "epatarroyo"
-    ],
-    "repositories_contributed": 1
-  },
-  {
-    "user": "rulrok",
-    "collaborator_count": 12,
-    "collaborators": [
-      "matjack1",
       "jwsloan",
-      "potomak",
-      "madeindjs",
-      "Drahkir",
-      "danrleypereira",
-      "hoffmanc",
-      "dependabot[bot]",
-      "morrme",
-      "pirosm1",
-      "etagwerker",
-      "epatarroyo"
-    ],
-    "repositories_contributed": 1
-  },
-  {
-    "user": "pirosm1",
-    "collaborator_count": 12,
-    "collaborators": [
-      "etagwerker",
-      "matjack1",
-      "jwsloan",
-      "potomak",
-      "madeindjs",
-      "Drahkir",
-      "danrleypereira",
-      "hoffmanc",
-      "dependabot[bot]",
       "morrme",
       "rulrok",
-      "epatarroyo"
-    ],
-    "repositories_contributed": 1
-  },
-  {
-    "user": "morrme",
-    "collaborator_count": 12,
-    "collaborators": [
-      "etagwerker",
       "matjack1",
-      "jwsloan",
-      "potomak",
-      "madeindjs",
-      "Drahkir",
-      "danrleypereira",
-      "hoffmanc",
-      "dependabot[bot]",
-      "pirosm1",
-      "rulrok",
-      "epatarroyo"
+      "epatarroyo",
+      "pirosm1"
     ],
     "repositories_contributed": 1
   },
@@ -219,18 +86,132 @@
     "user": "etagwerker",
     "collaborator_count": 12,
     "collaborators": [
-      "matjack1",
-      "jwsloan",
+      "dependabot[bot]",
+      "hoffmanc",
       "potomak",
       "madeindjs",
-      "Drahkir",
       "danrleypereira",
-      "hoffmanc",
-      "dependabot[bot]",
+      "Drahkir",
+      "jwsloan",
       "morrme",
-      "pirosm1",
       "rulrok",
-      "epatarroyo"
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
+    ],
+    "repositories_contributed": 1
+  },
+  {
+    "user": "danrleypereira",
+    "collaborator_count": 12,
+    "collaborators": [
+      "dependabot[bot]",
+      "hoffmanc",
+      "potomak",
+      "madeindjs",
+      "etagwerker",
+      "Drahkir",
+      "jwsloan",
+      "morrme",
+      "rulrok",
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
+    ],
+    "repositories_contributed": 4
+  },
+  {
+    "user": "Drahkir",
+    "collaborator_count": 12,
+    "collaborators": [
+      "dependabot[bot]",
+      "hoffmanc",
+      "potomak",
+      "madeindjs",
+      "etagwerker",
+      "danrleypereira",
+      "jwsloan",
+      "morrme",
+      "rulrok",
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
+    ],
+    "repositories_contributed": 1
+  },
+  {
+    "user": "jwsloan",
+    "collaborator_count": 12,
+    "collaborators": [
+      "dependabot[bot]",
+      "hoffmanc",
+      "potomak",
+      "madeindjs",
+      "etagwerker",
+      "danrleypereira",
+      "Drahkir",
+      "morrme",
+      "rulrok",
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
+    ],
+    "repositories_contributed": 1
+  },
+  {
+    "user": "morrme",
+    "collaborator_count": 12,
+    "collaborators": [
+      "dependabot[bot]",
+      "hoffmanc",
+      "potomak",
+      "madeindjs",
+      "etagwerker",
+      "danrleypereira",
+      "Drahkir",
+      "jwsloan",
+      "rulrok",
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
+    ],
+    "repositories_contributed": 1
+  },
+  {
+    "user": "rulrok",
+    "collaborator_count": 12,
+    "collaborators": [
+      "dependabot[bot]",
+      "hoffmanc",
+      "potomak",
+      "madeindjs",
+      "etagwerker",
+      "danrleypereira",
+      "Drahkir",
+      "jwsloan",
+      "morrme",
+      "matjack1",
+      "epatarroyo",
+      "pirosm1"
+    ],
+    "repositories_contributed": 1
+  },
+  {
+    "user": "matjack1",
+    "collaborator_count": 12,
+    "collaborators": [
+      "dependabot[bot]",
+      "hoffmanc",
+      "potomak",
+      "madeindjs",
+      "etagwerker",
+      "danrleypereira",
+      "Drahkir",
+      "jwsloan",
+      "morrme",
+      "rulrok",
+      "epatarroyo",
+      "pirosm1"
     ],
     "repositories_contributed": 1
   },
@@ -238,18 +219,37 @@
     "user": "epatarroyo",
     "collaborator_count": 12,
     "collaborators": [
-      "etagwerker",
-      "matjack1",
-      "jwsloan",
+      "dependabot[bot]",
+      "hoffmanc",
       "potomak",
       "madeindjs",
-      "Drahkir",
+      "etagwerker",
       "danrleypereira",
-      "hoffmanc",
-      "dependabot[bot]",
+      "Drahkir",
+      "jwsloan",
       "morrme",
-      "pirosm1",
-      "rulrok"
+      "rulrok",
+      "matjack1",
+      "pirosm1"
+    ],
+    "repositories_contributed": 1
+  },
+  {
+    "user": "pirosm1",
+    "collaborator_count": 12,
+    "collaborators": [
+      "dependabot[bot]",
+      "hoffmanc",
+      "potomak",
+      "madeindjs",
+      "etagwerker",
+      "danrleypereira",
+      "Drahkir",
+      "jwsloan",
+      "morrme",
+      "rulrok",
+      "matjack1",
+      "epatarroyo"
     ],
     "repositories_contributed": 1
   }
