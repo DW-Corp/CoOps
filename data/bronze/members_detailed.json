@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-19T10:24:16.606076",
+      "extracted_at": "2026-12-20T10:30:09.593149",
       "file_path": "data/bronze/members_detailed.json",
       "record_count": 24
     }
@@ -314,7 +314,7 @@
     "hireable": null,
     "bio": "I break problems down, build software up, and let AI agents do the heavy lifting 😄",
     "twitter_username": "pierodibello",
-    "public_repos": 317,
+    "public_repos": 318,
     "public_gists": 235,
     "followers": 108,
     "following": 22,
