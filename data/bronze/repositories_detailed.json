@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-27T11:30:07.334010",
+      "extracted_at": "2026-12-28T13:47:34.870117",
       "file_path": "data/bronze/repositories_detailed.json",
       "record_count": 5
     }
@@ -141,7 +141,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-12-27T11:30:05.638849",
+      "extracted_at": "2026-12-28T13:47:33.567901",
       "file_path": "data/bronze/repo_reurb-ibict.json"
     }
   },
@@ -286,7 +286,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-12-27T11:30:06.062633",
+      "extracted_at": "2026-12-28T13:47:33.911213",
       "file_path": "data/bronze/repo_MIT.json"
     }
   },
@@ -425,7 +425,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-12-27T11:30:06.474633",
+      "extracted_at": "2026-12-28T13:47:34.218207",
       "file_path": "data/bronze/repo_pro-bono.json"
     }
   },
@@ -564,7 +564,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-12-27T11:30:06.922448",
+      "extracted_at": "2026-12-28T13:47:34.557688",
       "file_path": "data/bronze/repo_Clash.json"
     }
   },
@@ -709,7 +709,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-12-27T11:30:07.333796",
+      "extracted_at": "2026-12-28T13:47:34.869874",
       "file_path": "data/bronze/repo_tomatoes.json"
     }
   }
