@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-27T11:30:46.027115",
+      "extracted_at": "2026-12-28T13:48:07.239092",
       "file_path": "data/silver/repository_collaboration_analysis.json",
       "record_count": 5
     }
@@ -10,18 +10,18 @@
     "repo": "tomatoes",
     "contributor_count": 13,
     "contributors": [
-      "Drahkir",
-      "rulrok",
-      "etagwerker",
       "danrleypereira",
-      "hoffmanc",
+      "rulrok",
       "pirosm1",
-      "jwsloan",
-      "madeindjs",
-      "matjack1",
-      "epatarroyo",
-      "dependabot[bot]",
+      "Drahkir",
       "potomak",
+      "madeindjs",
+      "dependabot[bot]",
+      "etagwerker",
+      "hoffmanc",
+      "epatarroyo",
+      "jwsloan",
+      "matjack1",
       "morrme"
     ],
     "potential_collaborations": 78,
