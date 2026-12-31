@@ -31,9 +31,9 @@
   "followers": 65,
   "following": 18,
   "created_at": "2008-10-23T06:42:07Z",
-  "updated_at": "2026-12-15T07:57:16Z",
+  "updated_at": "2026-12-31T06:05:03Z",
   "_metadata": {
-    "extracted_at": "2026-12-30T12:25:48.732231",
+    "extracted_at": "2026-12-31T12:47:57.133656",
     "file_path": "data/bronze/member_vrybas.json"
   }
 }
