@@ -28,12 +28,12 @@
   "twitter_username": null,
   "public_repos": 197,
   "public_gists": 45,
-  "followers": 190,
+  "followers": 191,
   "following": 142,
   "created_at": "2009-11-16T10:44:47Z",
   "updated_at": "2026-11-17T13:58:19Z",
   "_metadata": {
-    "extracted_at": "2027-01-01T13:18:26.915669",
+    "extracted_at": "2027-01-02T11:50:34.993292",
     "file_path": "data/bronze/member_potomak.json"
   }
 }
